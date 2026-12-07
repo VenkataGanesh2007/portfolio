@@ -108,9 +108,7 @@
                 flex-direction: column;
                 gap: 10px;
             }
-            #skills{
-                width: 600x;
-            }
+            
             }
             
            hr{
@@ -177,6 +175,18 @@
            }
            .film.active{
             display: block;
+           }
+           #explore{
+            width: 500px;
+           }
+           @media(max-width:600px){
+            #cards{
+                display: flex;
+                flex-direction: column;
+            }
+            #explore{
+                width: 200px;
+            }
            }
         </style>
         <body>
@@ -272,7 +282,7 @@
                 <p style="color: #F5F7FA;text-align: center;">MIND</p>
                 <p style="text-align: center;">That was already did by many film makers.This is not unique.<br>If We did it, what is uniqueness in this?</p>
                 <div style="display : flex;justify-content: center;align-items: center;">
-                    <a href="https://www.celtx.com/a/ux/index#documents" target="_blank"><button style="width: 500px;margin-top: 30px;">Explore More </button></a>
+                    <a href="https://www.celtx.com/a/ux/index#documents" target="_blank"><button style="margin-top: 30px;" id="explore" >Explore More </button></a>
                 </div>
             </div>
             <script>
