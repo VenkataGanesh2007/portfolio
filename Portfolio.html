@@ -103,10 +103,14 @@
             color: gray;
            }
            @media(max-width : 600px){
-            #about,#hero-section,#skills{
+            #about,#hero-section{
                 display: flex;
                 flex-direction: column;
                 gap: 10px;
+            }
+            #skills{
+                width: 600x;
+            }
             }
             
            hr{
@@ -232,8 +236,11 @@
                     </div>
             </div>
             <div id = "skills">
-                <h1 style="color: gray; margin-bottom: 0;">Skills</h1>
-                <hr style="width: 3%; margin-top: 0;">
+                <div>
+                    <h1 style="color: gray; margin-bottom: 0;text-align: center;">Skills</h1>
+                    <hr style="width: 3%; margin-top: 0;">
+                </div>
+                
                 <div id = "cards">
                     <div id = "card1">
                         <h1>Python</h1>
