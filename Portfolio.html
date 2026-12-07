@@ -1,0 +1,284 @@
+<html>
+    <head>
+        <title>Venkata Ganesh Dulla | Portfolio</title>
+        <meta name="viewport" content="width = device-width,initial-scale = 1.0">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+        <style>
+            body{
+                display: flex;
+                flex-direction: column;
+                background-color: #080B12;
+                font-family: 'Inter',sans-serif;
+                color: #F5F7FA;
+                margin: 0;
+            }
+            
+           #nav-bar{
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+            margin-right: 10px;
+            margin-left: 10px;
+           
+           } 
+           #nav-links,#quick-links,ul{
+            display: flex;
+            flex-direction: row;
+            justify-content: space-evenly;
+            gap:30px;
+            list-style-type: none;
+            
+           }
+           #quick-link{
+            gap: 10px;
+           }
+           #nav-links li{
+            color: gray;
+           }
+           
+           a{
+            text-decoration: none;
+            cursor: pointer;
+            color: gray;
+           }
+           #hero-section{
+            
+            display: flex;
+            flex-direction: row;
+            justify-content: space-around;
+            align-content: center;
+            margin-top: 50px ;
+           }
+           #hero-text{
+            display: flex;
+            align-items: center;
+           }
+           #photo{
+            background-color:#0f172a;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            color: white;
+           }
+           img{
+            float: center;
+            height: 200px;  
+            border: none;
+            border-radius: 10px; 
+           }
+           #hero-text{
+            display: flex;
+            flex-direction: column;
+            align-items: left;
+           }
+           p{
+            color: gray;
+           }
+           #about{
+            display: flex;
+            flex-direction: row;
+            justify-content: space-evenly;
+            margin-top: 30px;
+            
+           }
+           #card{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            border: none;
+            background-color: #0f172a;
+            border-radius: 10px;
+            flex: 1;
+            margin: 10px;
+            padding: 20px;
+            }
+           li{
+            font-size: 14pt;
+            color: gray;
+           }
+           @media(max-width : 600px){
+            #about,#hero-section{
+                display: flex;
+                flex-direction: column;
+            }
+           }
+           hr{
+            border: 1px solid gray;
+            width: 100%;
+            margin-top: 0;
+           }
+           #skills{
+            border: none;
+            border-radius: 10px;
+            background-color: #172A3A;
+            margin-top: 20px;
+            text-align: center;
+           }
+           #card1{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            border: 2px solid #172A3A;
+            background-color: none;
+            border-radius: 10px;
+            flex: 1;
+            margin: 10px;
+            padding: 20px;
+           }
+           #cards{
+            display: flex;
+            flex-direction: row;
+            justify-content: space-evenly;
+            align-items: center;
+           }
+           #card1 h1{
+            color: white;
+           }
+           #card1 p{
+            color:#93C5FD
+           }
+
+           footer{
+            display: flex;
+            flex-direction: column;
+            text-align: center;
+            margin-top: 30px;
+           }
+           button{
+            padding: 15px;
+            border: none;
+            background-color: #0f172a;
+            border-radius: 10px;
+            color:gray;
+            cursor: pointer;
+            font-size: 14pt;
+            box-shadow: 0px 0px 5px gray;
+           }
+           .film{
+            display: none;
+            padding: 20px;
+            font-family: 'Courier',sans-serif;
+            border: 1px dashed gray;
+            border-radius: 10px;
+            margin-top: 30px;
+            
+           }
+           .film.active{
+            display: block;
+           }
+        </style>
+        <body>
+            
+            <nav id = "nav-bar">
+                <h1>Venkata Ganesh Dulla</h1>
+                <div id = "nav-links">
+                    <ul>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="https://www.linkedin.com/in/venkataganeshdulla/" target="_blank" rel="noopener noreferrer">Connect</a></li>
+                        <li><a href = "#contact">Contact</a></li>
+                    </ul>
+                </div>
+            </nav>
+            <hr>
+            <div id = "hero-section">
+                <div id= "hero-text">
+                    <h1 style="font-size: 30pt;margin-bottom: 0;">Hello, I'm Venkata Ganesh</h1>
+                    <p>A Computer Science Student With Film making Aspiration. Interested in Automating everything .<br> Studing at <a href="https://rguktn.ac.in" style="color: gray;">Rajiv Gandhi University Of Knowledge Technologies - Nuzvid.</a></p>
+                    <ul>
+                        <li><i class="fa-solid fa-graduation-cap"></i> Student</li>
+                        <li><i class="fa-solid fa-code"></i> Software Engineer</li>
+                        <li><i class="fa-solid fa-video"></i> Film maker</li>
+                    </ul>
+                    <a href="https://www.linkedin.com/in/venkataganeshdulla/" target="_blank" rel="noopener noreferrer"><button>Connect With Me </button></a>
+                </div>
+                <div id = "photo">
+                    <img src="myself.jpg" alt="Photo graph">
+                    <h1>Venkata Ganesh</h1>
+                    <p style="color: gray;">2<sup>nd</sup> year Computer Science Student <br>working on Web Technologies</p>
+                    <ul id = "quick-links">
+                        <li><a href="https://www.instagram.com/venkat_aganesh/" target="_blank"><i class="fa-brands fa-instagram" style="color:gray;font-size: 20pt;"></i></a></li>
+                        <li><a href="https://www.linkedin.com/in/venkataganeshdulla/" target="_blank"><i class="fa-brands fa-linkedin" style="color:gray;font-size: 20pt;"></i></a></li>
+                        <li><a><i class="fa-brands fa-google" style="color:gray;font-size: 20pt;"></i></a></li>
+                        
+                    </ul>
+                </div>
+            </div>
+            <h1 style="text-align: center;color: gray;font-size: 30pt;">About</h1>
+            <div id = "about">
+                    
+                    <div id = "card">
+                        <h1><i class="fa-solid fa-graduation-cap" style="margin-bottom: 0;"></i> Graduation</h1>
+                        <hr>
+                        <p>At Rajiv Gandhi University Of Knowledge Technologies.Completed course in Computer Science between 2025-2026.</p>
+                    </div>
+                    <div id = "card">
+                        <h1><i class="fa-solid fa-book-open"></i> Intermediate</h1>
+                        <hr>
+                        <p>At Rajiv Gandhi University Of Knowledge Technologies.Completed Intermediate (Pre-University course) between 2025-2026.</p>
+                    </div>
+                    <div id = "card">
+                        <h1><i class = "fa-solid fa-school"></i> Secondary Education</h1>
+                        <hr>
+                        <p>ZPH School Challapeta,Vizianagaram between 2018-2023</p>
+
+                    </div>
+            </div>
+            <div id = "skills">
+                <h1 style="color: gray; margin-bottom: 0;">Skills</h1>
+                <hr style="width: 3%; margin-top: 0;">
+                <div id = "cards">
+                    <div id = "card1">
+                        <h1>Python</h1>
+                        <p>for Projects in <a href="https://github.com/dashboard">Python</a></p>
+                    </div>
+                    <div id = "card1">
+                        <h1>C</h1>
+                        <p>for Projects in <a href="https://github.com/dashboard">C</a></p>
+                    </div>
+                    <div id="card1">
+                        <h1>Java</h1>
+                        <p>for Projects in <a href="https://github.com/dashboard">Java</a></p>
+                    </div>
+                    <div id="card1">
+                        <h1>Web Technology</h1>
+                        <p>for Projects in <a href="https://github.com/dashboard">Web Technologies</a></p>
+                    </div>
+                </div>
+            </div>
+            <div style="display : flex;justify-content: center;align-items: center;">
+                <button type="button" style="width: 500px;margin-top: 30px;" id ="btn">Explore Films & Scripts</button>
+            </div>
+            
+            <div id = "film" class="film">
+                <h1 style="color: gray;text-align: center;font-family: 'Inter',sans-serif;">Scripts & Ideas</h1>
+                <p><span style="color: #F5F7FA;">EXT . MIND - DAY</span><br>No idea was striking .I went to coffee shop and ordered a coffe Then started thinking where I left. My heart is communicating with me</p>
+                <p style="color: #F5F7FA;text-align: center;">HEART</p>
+                <p style="text-align: center;">Let's write life an engineering boy's life and his struggles<br>This will be more relavent</p>
+                <p style="color: #F5F7FA;text-align: center;">MIND</p>
+                <p style="text-align: center;">That was already did by many film makers.This is not unique.<br>If We did it, what is uniqueness in this?</p>
+                <div style="display : flex;justify-content: center;align-items: center;">
+                    <a href="https://www.celtx.com/a/ux/index#documents" target="_blank"><button style="width: 500px;margin-top: 30px;">Explore More </button></a>
+                </div>
+            </div>
+            <script>
+                let btn = document.getElementById("btn")
+                let display = document.getElementById("film")
+                btn.addEventListener("click",()=>{
+                    display.classList.add("active");
+                })
+            </script>
+        </body>
+        <footer id="contact">
+            <hr>
+           <p>for any queries<br>Mobile : +91 8328426810  Email : n230725@rguktn.ac.in <br> all rights are reserved</p>
+           
+        </footer>
+    </head>
+</html>
