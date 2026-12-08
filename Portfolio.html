@@ -179,6 +179,9 @@
            #explore{
             width: 500px;
            }
+           #menu{
+            display: none;
+           }
            @media(max-width:600px){
             #cards{
                 display: flex;
@@ -188,10 +191,20 @@
                 width: 200px;
             }
             #nav-bar{
+                display: flex;
+                flex-direction: row;
+                gap: 25px;
+                justify-content: space-evenly;
                 width:fit-content;
             }
             #hero-section{
                 padding :0px 40px 0px 40px
+            }
+            #nav-links #menu{
+                display: block;
+            }
+            #nav-links #normal{
+                display: none;
             }
             
            }
@@ -209,19 +222,54 @@
             background-color: #F5F7FA;
             color: #080B12;
            }
-           
+           #menu-bar{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 50%;
+            height: 35px;
+            width: 35px;
+            margin-top:10px
+           }
+           #menu-options{
+            display: none;
+            position: absolute;
+            top: 70px;
+            
+            box-shadow: 0 2px 10px #F5F7FA;
+            border-radius: 8px;
+            
+            max-width: 60px;
+           }
+           #menu{
+            position: relative;
+            display: inline-block;
+            
+           }
         </style>
         <body>
             
             <nav id = "nav-bar">
                 <h1>Venkata Ganesh Dulla</h1>
                 <div id = "nav-links">
-                    <ul>
-                        <li><a href="#about">About</a></li>
-                        <li><a href="https://www.linkedin.com/in/venkataganeshdulla/" target="_blank" rel="noopener noreferrer">Connect</a></li>
-                        <li><a href = "#contact">Contact</a></li>
-                        
-                    </ul>
+                    <div id = "menu">
+                        <button id = "menu-bar"><i class="fa-solid fa-bars"></i></button>
+                        <div id = "menu-options">
+                            
+                            <a href="#about">About</a>
+                            <a href="https://www.linkedin.com/in/venkataganeshdulla/" target="_blank" rel="noopener noreferrer">Connect</a>
+                            <a href = "#contact">Contact</a>
+                            
+                        </div>
+                    </div>
+                    <div id = "normal">
+                        <ul>
+                            <li><a href="#about">About</a></li>
+                            <li><a href="https://www.linkedin.com/in/venkataganeshdulla/" target="_blank" rel="noopener noreferrer">Connect</a></li>
+                            <li><a href = "#contact">Contact</a></li>
+                        </ul>
+                    </div>
+                    
                     <button id ="theme"><i class="fa-solid fa-moon" id = "icon"></i></button>
                 </div>
                 
@@ -315,7 +363,8 @@
                 let btn = document.getElementById("btn")
                 let display = document.getElementById("film")
                 let icon = document.getElementById("icon")
-                
+                let menu = document.getElementById("menu-bar")
+                let option = document.getElementById("menu-options");
                 btn.addEventListener("click",()=>{
                     display.classList.add("active");
                 })
@@ -330,6 +379,15 @@
                     body.classList.toggle("dark")
                     
                 })
+                menu.addEventListener("click",()=>{
+                    option.style.display = "flex"
+                    option.style.flexDirection = "column"
+                    option.style.padding ="30px"
+                    option.style.gap = "20px";
+                    option.style.width  = "100px"
+
+                })
+
             </script>
         </body>
         <footer id="contact">
