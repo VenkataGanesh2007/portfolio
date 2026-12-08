@@ -187,7 +187,29 @@
             #explore{
                 width: 200px;
             }
+            #nav-bar{
+                width:fit-content;
+            }
+            #hero-section{
+                padding :0px 40px 0px 40px
+            }
+            
            }
+           #theme{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 35px;
+            width: 35px;
+            border-radius: 50%;
+            justify-content: center;
+            margin-top: 10px;
+           }
+           .dark{
+            background-color: #F5F7FA;
+            color: #080B12;
+           }
+           
         </style>
         <body>
             
@@ -198,8 +220,11 @@
                         <li><a href="#about">About</a></li>
                         <li><a href="https://www.linkedin.com/in/venkataganeshdulla/" target="_blank" rel="noopener noreferrer">Connect</a></li>
                         <li><a href = "#contact">Contact</a></li>
+                        
                     </ul>
+                    <button id ="theme"><i class="fa-solid fa-moon" id = "icon"></i></button>
                 </div>
+                
             </nav>
             <hr>
             <div id = "hero-section">
@@ -286,10 +311,24 @@
                 </div>
             </div>
             <script>
+                let body = document.querySelector("body");
                 let btn = document.getElementById("btn")
                 let display = document.getElementById("film")
+                let icon = document.getElementById("icon")
+                
                 btn.addEventListener("click",()=>{
                     display.classList.add("active");
+                })
+                let theme = document.getElementById("theme");
+                theme.addEventListener("click",()=>{
+                    if(icon.classList.contains("fa-moon")){
+                        icon.classList.replace("fa-moon","fa-sun")
+                    }
+                    else{
+                        icon.classList.replace("fa-sun","fa-moon");
+                    }
+                    body.classList.toggle("dark")
+                    
                 })
             </script>
         </body>
